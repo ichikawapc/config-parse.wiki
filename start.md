@@ -36,7 +36,7 @@ git branch hogehoge
 
 その上で、今作ったbranchを見るようにブランチの移動をします。
 
-![switch](https://github.com/ichikawapc/config-parse/assets/116368810/621638d7-a5f8-4e11-8e8a-2698764fb74e)
+![switch2](https://github.com/ichikawapc/config-parse/assets/116368810/b405b422-0774-4812-a213-2d617ea74116)
 
 
 ```
