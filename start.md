@@ -9,6 +9,8 @@
 
 ### 1. リモートリポジトリをローカルにcloneする
 リモートにあるリポジトリのクローンとしてこのプロジェクトディレクトリ(フォルダ)を自分のPCの中に複製します。
+![gitclone](https://github.com/ichikawapc/config-parse/assets/116368810/9eee8226-807a-4d99-b0e1-8c676e699ece)
+
 
 Windowsの人は GitBash, MacとLinuxの人はシェルで好きな作業ディレクトリへ移動して、次を実行。
 
@@ -34,9 +36,17 @@ git branch hogehoge
 
 その上で、今作ったbranchを見るようにブランチの移動をします。
 
+![switch](https://github.com/ichikawapc/config-parse/assets/116368810/621638d7-a5f8-4e11-8e8a-2698764fb74e)
+
+
 ```
 git switch hogehoge
 ```
 (`git checkout` は古いやり方だけどそっちでもいいよ)
 
+## トラブルシューティング
+(TODO)
+
+## 次やること
+* [日々やること](daily)
 
