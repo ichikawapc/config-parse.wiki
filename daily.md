@@ -46,5 +46,8 @@ git push --set-upstream origin <ブランチ名>
 ```
 とします。
 
-## (5. ブラウザからgithubリモートリポジトリを確認)
+## 5. ブラウザからgithubリモートリポジトリを確認
 
+ブラウザで https://github.com/ichikawapc/config-parse にアクセスして、「main ▽」のところを押して自分の作ったブランチが見つかればうまくいっています。
+
+<img width="312" alt="スクリーンショット 0005-10-29 10 18 12" src="https://github.com/ichikawapc/config-parse/assets/116368810/91d8c2bd-be1d-4e08-940d-e6188f0cca73">
