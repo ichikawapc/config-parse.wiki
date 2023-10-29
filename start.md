@@ -43,10 +43,10 @@ git branch hogehoge
 git switch hogehoge
 ```
 (`git checkout` は古いやり方だけどそっちでもいいよ)
-
+https://github.com/ichikawapc/config-parse/wiki/_new
 ## トラブルシューティング
 (TODO)
 
 ## 次やること
 * [日々やること](daily)
-
+* [PR(プルリクエスト)つくるためにやること](create-pr)
