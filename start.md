@@ -48,5 +48,5 @@ https://github.com/ichikawapc/config-parse/wiki/_new
 (TODO)
 
 ## 次やること
-* [日々やること](daily)
+* [開発作業する日にやること](daily)
 * [PR(プルリクエスト)つくるためにやること](create-pr)
