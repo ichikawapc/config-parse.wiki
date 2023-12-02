@@ -31,12 +31,18 @@ PR(プルリクエスト)はgitではなくgithubの機能です。
 - 自分のブランチを確認
 - 「Create Pull Request」 みたいなボタン(リンク?)が出ているのでそちらをクリック
 - targetが `main` ブランチになっていることを確認
-- Descriptionに次を書いてcreateします
+- Descriptionに次を書いてcreateします(<...>のところを自分の言葉で書いてね)
 ```md
 <概要>
+
 ## 目的
 <何のためにこの作業をしたか>
+
 ## 確認方法
 <自分の確認方法とか確認結果のスクリーン画像とか>
+
+## 関連 issue (ある場合は)
+* https://github.com/ichikawapc/config-parse/issues/XXXX
+
 ```
 - reviewers を `ringospoon` にします
