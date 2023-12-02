@@ -1,30 +1,32 @@
 # PR(プルリクエスト)つくるためにやること
 
-## 1. 作業用のブランチを作成して切り替えます
-
-いったん `main` ブランチに移動します。
+## 1. 手元のmainブランチを最新にします
+リモートの情報を取ってきます。
+```console
+git fetch --prune
 ```
+mainブランチを最新にします。
+```console
 git switch main
+git merge --ff
 ```
 
-ブランチを作成(トピックブランチと呼びます)します。そしてそっちに切り替えます。
+## 2. PR用のトピックブランチを最新にrebaseする
 
 ```console
-git branch <ブランチ名>
 git switch <ブランチ名>
 ```
 
 リモートのリポジトリに更新があるかもしれないから取ってきます。
 ``` console
-git fetch --prune
 git rebase origin/main
 ```
 
-## 2. 開発作業をしてcommitを繰り返します、そしてpushします
+## 3. 開発作業をしてcommitを繰り返します、そしてpushします
 
 詳しくはこちら: https://github.com/ichikawapc/config-parse/wiki/daily
 
-## 3. PRの作成
+## 4. PRの作成
 
 PR(プルリクエスト)はgitではなくgithubの機能です。
 - ブラウザで https://github.com/ichikawapc/config-parse/ を確認
